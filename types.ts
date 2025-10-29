@@ -1,3 +1,5 @@
+// Fix: Import React to provide the React namespace for the React.FC type used in the Experiment interface.
+import React from 'react';
 
 export enum GateType {
   AND = 'AND',
@@ -24,4 +26,11 @@ export interface Gate {
   description: string;
   inputs: number;
   truthTable: TruthTableRow[];
+}
+
+export interface Experiment {
+  id: number;
+  title: string;
+  description: string;
+  component: React.FC;
 }

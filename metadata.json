@@ -1,5 +1,5 @@
 {
-  "name": "Logic Gate Simulator",
-  "description": "An interactive lab simulator to verify the behavior of common logic gates like AND, OR, NAND, NOR, XOR, XNOR, NOT, and Buffer. Users can toggle inputs and observe the real-time output, with a corresponding truth table displayed for the selected gate.",
+  "name": "Digital Logic Lab Simulator",
+  "description": "An interactive virtual lab for practicing and verifying fundamental digital logic experiments. Includes basic gate verification, universal gates, De Morgan's theorem, adders, flip-flops, counters, and more.",
   "requestFramePermissions": []
 }
