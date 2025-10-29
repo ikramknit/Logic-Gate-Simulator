@@ -1,4 +1,3 @@
-
 import React, { useState, useMemo } from 'react';
 import { GateType, InputValue } from './types';
 import { GATES, getGateByType } from './constants';
@@ -31,13 +30,13 @@ const App: React.FC = () => {
   };
 
   return (
-    <div className="bg-gray-900 text-gray-200 min-h-screen font-sans flex flex-col items-center p-4 sm:p-6 lg:p-8">
+    <div className="bg-slate-900 text-gray-200 min-h-screen font-sans flex flex-col items-center p-4 sm:p-6 lg:p-8">
       <header className="w-full max-w-7xl mb-6 text-center">
-        <h1 className="text-4xl sm:text-5xl font-bold text-cyan-400 tracking-wider">
+        <h1 className="text-4xl sm:text-5xl font-bold text-red-400 tracking-wider">
           Logic Gate Simulator
         </h1>
         <p className="text-lg text-gray-400 mt-2">
-          Verify the behavior of digital logic gates
+          An interactive digital logic lab
         </p>
       </header>
       
@@ -51,8 +50,8 @@ const App: React.FC = () => {
         </aside>
 
         <div className="flex-1 flex flex-col gap-8">
-          <section className="bg-gray-800 border border-gray-700 rounded-2xl p-6 shadow-2xl shadow-cyan-500/10">
-            <h2 className="text-2xl font-semibold mb-4 text-cyan-400 border-b-2 border-gray-700 pb-2">
+          <section className="bg-slate-800 border border-slate-700 rounded-2xl p-6 shadow-2xl shadow-red-500/10">
+            <h2 className="text-2xl font-semibold mb-4 text-red-400 border-b-2 border-slate-700 pb-2">
               Simulation Workbench
             </h2>
             <SimulationArea
@@ -65,8 +64,8 @@ const App: React.FC = () => {
             />
           </section>
 
-          <section className="bg-gray-800 border border-gray-700 rounded-2xl p-6 shadow-2xl shadow-cyan-500/10">
-            <h2 className="text-2xl font-semibold mb-4 text-cyan-400 border-b-2 border-gray-700 pb-2">
+          <section className="bg-slate-800 border border-slate-700 rounded-2xl p-6 shadow-2xl shadow-red-500/10">
+            <h2 className="text-2xl font-semibold mb-4 text-red-400 border-b-2 border-slate-700 pb-2">
               Details
             </h2>
             <p className="text-gray-400 mb-6">{selectedGate.description}</p>
@@ -75,7 +74,7 @@ const App: React.FC = () => {
         </div>
       </main>
       <footer className="w-full max-w-7xl mt-8 text-center text-gray-500">
-        <p>Built with React, TypeScript, and Tailwind CSS</p>
+        <p>Built for the modern digital lab</p>
       </footer>
     </div>
   );

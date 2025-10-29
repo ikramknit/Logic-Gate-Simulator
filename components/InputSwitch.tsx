@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { InputValue } from '../types';
 
@@ -16,19 +15,25 @@ const InputSwitch: React.FC<InputSwitchProps> = ({ label, value, onChange }) => 
   };
 
   return (
-    <div className="flex flex-col items-center gap-2">
-      <span className="text-sm font-medium text-gray-400">{label}</span>
-      <button
+    <div className="flex flex-col items-center gap-3">
+      <span className="text-sm font-medium text-gray-300 tracking-wider">{label}</span>
+      <div 
+        className="w-16 h-20 bg-slate-600 rounded-lg shadow-inner flex items-center justify-center cursor-pointer"
+        style={{background: 'linear-gradient(145deg, #475569, #64748b)'}}
         onClick={handleClick}
-        className="w-20 h-10 rounded-full p-1 transition-colors duration-300 ease-in-out focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-gray-800 focus:ring-cyan-500"
-        style={{ background: isActive ? '#06B6D4' : '#374151' }}
+        aria-label={`Toggle ${label}`}
+        role="switch"
+        aria-checked={isActive}
       >
-        <div
-          className="bg-white w-8 h-8 rounded-full shadow-md transform transition-transform duration-300 ease-in-out"
-          style={{ transform: isActive ? 'translateX(40px)' : 'translateX(0px)' }}
-        ></div>
-      </button>
-      <span className={`font-mono text-xl font-bold ${isActive ? 'text-cyan-400' : 'text-gray-500'}`}>
+        <div className={`
+          w-4 h-12 bg-gray-300 rounded-full shadow-md relative transition-transform duration-200 ease-in-out
+          before:content-[''] before:absolute before:w-full before:h-1/2 before:top-0 before:left-0 before:bg-gray-400/50 before:rounded-t-full
+        `}
+        style={{ transform: isActive ? 'rotate(-30deg)' : 'rotate(30deg)' }}
+        >
+        </div>
+      </div>
+      <span className={`font-mono text-2xl font-bold ${isActive ? 'text-red-400' : 'text-gray-400'}`}>
         {value}
       </span>
     </div>
